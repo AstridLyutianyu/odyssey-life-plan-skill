@@ -1,0 +1,4 @@
+interface:
+  display_name: "Odyssey Life Plan"
+  short_description: "Use AI to explore five-year life paths"
+  default_prompt: "Use $odyssey-life-plan to help me explore three possible five-year life paths."
